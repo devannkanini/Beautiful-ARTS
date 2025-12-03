@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beau-Arts </title>
+
+  <link rel="stylesheet" href="assets/style/css/main.min.css" />
+  <link rel="shortcut icon" href="assets/svg/logo.svg" type="image/x-icon" />
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg bg-primary position-relative z-3">
+      <div class="container py-4">
+        <a class="navbar-brand" href="#home">
+          <img
+            src="assets/svg/logo.svg"
+            alt="logo"
+            class="img-fluid me-4"
+            width="40"
+            rcset=""
+          />
+        </a>
+        <button
+          class="navbar-toggler bg-warning rounded-5 border-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a
+                class="nav-link active text-light"
+                aria-current="page"
+                href="#home"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-light" href="#gallery">Gallery</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle text-light"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                more
+              </a>
+              <ul class="dropdown-menu">
+                <li>
+                  <a class="dropdown-item" href="#sponsorship">Sponsorship</a>
+                </li>
+                <li><a class="dropdown-item" href="#about-us">About US</a></li>
+                <li>
+                  <hr class="dropdown-divider" />
+                </li>
+                <li>
+                  <a class="dropdown-item" href="#contact-us">Contact US</a>
+                </li>
+              </ul>
+            </li>
+          </ul>
+          <form class="d-flex" role="search">
+            <input
+              class="form-control me-2 rounded-5"
+              type="search"
+              placeholder=" Find art..."
+              aria-label="Search"
+            />
+            <button
+              class="btn btn-outline-warning rounded-5 px-4 py-2"
+              type="submit"
+            >
+              Search
+            </button>
+          </form>
+        </div>
+      </div>
+    </nav>
+  <!-- GALLERY -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center display-4 fw-bold text-primary mb-5">Gallery</h2>
+
+      <div class="row g-4">
+
+        <div class="col-md-4">
+          <div class="card shadow border-0">
+            <img src="assets\images\Baby Angel.jpg" class="card-img-top"
+            style="height: 250px; object-fit: cover; width: 100%;"/>
+            <div class="card-body">
+              <h5 class="card-title">Baby Cupid</h5>
+              <p class="card-text">A Sculpture of a Baby Angel.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card shadow border-0">
+            <img src="assets\images\Camels in the Desert.jpg" class="card-img-top"
+            style="height: 250px; object-fit: cover; width: 100%;" />
+            <div class="card-body">
+              <h5 class="card-title">Camels in the desert</h5>
+              <p class="card-text">Camels During Sunset in the Desert.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card shadow border-0">
+            <img src="assets\images\Vintage Mustang.jpg" class="card-img-top"
+            style="height: 250px; object-fit: cover; width: 100%;" />
+            <div class="card-body">
+              <h5 class="card-title">Vintage Mustang</h5>
+              <p class="card-text">Classic retro Mustang.</p>
+            </div>
+          </div>
+        </div>
+         <div class="col-md-4">
+          <div class="card shadow border-0">
+            <img src="assets\images\Mural.jpg" class="card-img-top" 
+            style="height: 250px; object-fit: cover; width: 100%;"/>
+            <div class="card-body">
+              <h5 class="card-title">Cathedral Murals</h5>
+              <p class="card-text">Beautiful Murals in a Church.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+<footer class="bg-dark text-white text-center p-3">
+  <p>&copy; 2025 Art Gallery. All Rights Reserved.</p>
+</footer>
+</body>
+</html>
